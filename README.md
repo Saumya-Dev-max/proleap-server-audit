@@ -28,3 +28,6 @@ This project checks basic Linux Server health using a Bash automation script.
 ```bash
 chmod +x scripts/server-audit.sh
 bash scripts/server-audit.sh
+
+##Branching Practice
+This Line was added from feature-readme-update-branch.
