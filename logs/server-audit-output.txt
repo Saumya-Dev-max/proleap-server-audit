@@ -1,0 +1,73 @@
+ -----------------------------------------------------
+      PROLEAP SERVER AUDIT REPORT                     
+ -----------------------------------------------------
+
+1.HOSTNAME
+ -----------------------------------------------------
+centos9
+
+2. CURRENT USER
+ -----------------------------------------------------
+saumyaranjanroul
+
+3. PRESENT WORKING DIRECTORY
+ -----------------------------------------------------
+/home/saumyaranjanroul/proleap-server-audit
+
+4. DATE AND TIME
+ -----------------------------------------------------
+Thu Jun  4 07:16:02 AM IST 2026
+
+5. SYSTEM UPTIME
+ -----------------------------------------------------
+ 07:16:02 up  1:15,  1 user,  load average: 0.00, 0.03, 0.04
+
+6. DISK USAGE
+ -----------------------------------------------------
+Filesystem           Size  Used Avail Use% Mounted on
+devtmpfs             334M     0  334M   0% /dev
+tmpfs                367M   16K  367M   1% /dev/shm
+tmpfs                147M  4.4M  143M   3% /run
+/dev/mapper/cs-root   17G   11G  6.7G  61% /
+/dev/sda1            960M  556M  405M  58% /boot
+tmpfs                 74M   52K   74M   1% /run/user/42
+tmpfs                 74M   36K   74M   1% /run/user/1000
+
+7. MEMORY USAGE
+ -----------------------------------------------------
+               total        used        free      shared  buff/cache   available
+Mem:           732Mi       524Mi        76Mi       4.0Mi       250Mi       207Mi
+Swap:          2.0Gi       164Mi       1.8Gi
+
+ -----------------------------------------------------
+8. Top 5 Memory Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+gdm         1555  0.5 19.4 3425044 145596 tty1   Sl+  06:03   0:23 /usr/bin/gnome-shell
+gdm         2869  0.0  7.2 605268 54584 tty1     Sl   06:04   0:01 /usr/libexec/ibus-x11 --kill-daemon
+gdm         2505  0.0  3.4 661576 25516 tty1     Sl+  06:04   0:00 /usr/libexec/gsd-media-keys
+gdm         2498  0.0  3.2 739888 24616 tty1     Sl+  06:04   0:00 /usr/libexec/gsd-color
+gdm         2517  0.0  3.2 665472 24448 tty1     Sl+  06:04   0:00 /usr/libexec/gsd-power
+
+ -----------------------------------------------------
+9. NGINX SERVICE STATUS
+
+ -----------------------------------------------------
+10. LISTENING PORTS
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*          
+udp   UNCONN 0      0          127.0.0.1:323        0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:57686      0.0.0.0:*          
+udp   UNCONN 0      0               [::]:5353          [::]:*          
+udp   UNCONN 0      0              [::1]:323           [::]:*          
+tcp   LISTEN 0      244          0.0.0.0:5432       0.0.0.0:*          
+tcp   LISTEN 0      128          0.0.0.0:22         0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.1:631        0.0.0.0:*          
+tcp   LISTEN 0      244             [::]:5432          [::]:*          
+
+ -----------------------------------------------------
+11. LOCALHOST CURL TEST
+localhost web service not responding
+
+ -----------------------------------------------------
+           SERVER AUDIT COMPLETED                     
+ -----------------------------------------------------
